@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration Form</title>
+</head>
+<body>
+  <h2>Student Registration Form</h2>
+  <form>
+    First Name: <input type="text" maxlength="30"><br><br>
+    Last Name: <input type="text" maxlength="30"><br><br>
+
+    Date of Birth:
+    <select><option>Day</option></select>
+    <select><option>Month</option></select>
+    <select><option>Year</option></select><br><br>
+
+    Email ID: <input type="email"><br><br>
+    Mobile Number: <input type="text" maxlength="10"><br><br>
+
+    Gender:
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female<br><br>
+
+    Address:<br>
+    <textarea rows="3" cols="40"></textarea><br><br>
+
+    City: <input type="text" maxlength="30"><br><br>
+    Pin Code: <input type="text" maxlength="6"><br><br>
+    State: <input type="text" maxlength="30"><br><br>
+    Country: <input type="text" value="India" readonly><br><br>
+
+    Hobbies:<br>
+    <input type="checkbox"> Drawing
+    <input type="checkbox"> Singing
+    <input type="checkbox"> Dancing
+    <input type="checkbox"> Sketching
+    <input type="text" placeholder="Others"><br><br>
+
+    Qualification:<br>
+    <table border="1">
+      <tr>
+        <th>Sl. No.</th>
+        <th>Examination</th>
+        <th>Board</th>
+        <th>Percentage</th>
+        <th>Year of Passing</th>
+      </tr>
+      <tr>
+        <td>1</td><td>Class X</td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+      </tr>
+      <tr>
+        <td>2</td><td>Class XII</td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+      </tr>
+      <tr>
+        <td>3</td><td>Graduation</td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+      </tr>
+      <tr>
+        <td>4</td><td>Masters</td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+      </tr>
+    </table><br>
+
+    Courses Applied For:
+    <input type="checkbox"> BCA
+    <input type="checkbox"> B.Com
+    <input type="checkbox"> B.Sc
+    <input type="checkbox"> B.A<br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>
